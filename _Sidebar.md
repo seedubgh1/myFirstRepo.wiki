@@ -1,5 +1,12 @@
 - [Home](Home)
 - Dev Meeting Notes:
+    - [2017 Sep 06](September-06,-2017)
+    - [2017 Aug 30](August-30,-2017)
+    - [2017 Aug 23](August-23,-2017)
+    - [2017 Aug 19](August-16,-2017)
+    - [2017 Aug 09](August-09,-2017)
+    - [2017 Aug 02](August-02,-2017)
+    - [2017 Jul 26](July-26,-2017)
     - [2017 Jul 19](July-19,-2017)
     - [2017 Jul 12](July-12,-2017)
     - [2017 Jan 4](January-4,-2017)
