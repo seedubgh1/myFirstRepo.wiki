@@ -1,4 +1,5 @@
 - [Home](Home)
 - [FAQs](FAQs)
 - Dev Meeting Notes:
+    - [2017 Jul 12](July-12,-2017)
     - [2017 Jan 4](January-4,-2017)
